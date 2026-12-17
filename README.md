@@ -7,7 +7,7 @@ The original site ran on classic Google Sites and went offline when Google retir
 - `index.html`: home page, obituary and remembrances
 - `gbatts.html`: the 2004 GBATTS rehearsal video page
 - `music.html`: the CD Christian made with his sister Zelda
-- `style.css`: shared styles
+- `style.css`: shared styles. Each page has a classical background photo from Unsplash, loaded from Unsplash's own servers as their terms ask and credited in the footer.
 
 ## Still to restore
 
