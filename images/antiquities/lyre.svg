@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 130" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<title>Line drawing of a Greek lyre</title>
+<path d="M34 108C10 84 6 54 20 36c6-8 6-18-2-26"/>
+<path d="M66 108c24-24 28-54 14-72-6-8-6-18 2-26"/>
+<path d="M16 28h68"/>
+<path d="M30 108c8 14 32 14 40 0-8-8-32-8-40 0z"/>
+<path d="M40 28v76M47 28v78M53 28v78M60 28v76"/>
+<path d="M44 112h12"/>
+</svg>

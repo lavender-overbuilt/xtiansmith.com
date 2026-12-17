@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<title>Line drawing of a Greek amphora</title>
+<path d="M36 14h28v5H36z"/>
+<path d="M42 19v14C24 46 20 62 24 86c4 24 16 34 21 38v8h10v-8c5-4 17-14 21-38 4-24 0-40-18-53V19"/>
+<path d="M42 25c-16-4-20 14-15 28M58 25c16-4 20 14 15 28"/>
+<path d="M44 132h12v4H44z"/>
+<path d="M25 66h50M24 90h52"/>
+<path d="M27 72l6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6"/>
+<path d="M33 98c4 8 10 12 17 12s13-4 17-12"/>
+<circle cx="50" cy="52" r="5"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<title>Line drawing of an Athenian owl coin</title>
+<circle cx="50" cy="50" r="46"/>
+<circle cx="50" cy="50" r="41" stroke-dasharray="2 4"/>
+<path d="M36 36c-2-8 6-12 14-12s16 4 14 12c4 8 4 22-2 32-4 6-8 8-12 8s-8-2-12-8c-6-10-6-24-2-32z"/>
+<circle cx="43" cy="40" r="6"/><circle cx="57" cy="40" r="6"/>
+<circle cx="43" cy="40" r="1.5" fill="#000"/><circle cx="57" cy="40" r="1.5" fill="#000"/>
+<path d="M48 46l2 4 2-4"/>
+<path d="M44 56l3 3 3-3 3 3 3-3M44 63l3 3 3-3 3 3 3-3"/>
+<path d="M44 76v6M56 76v6M38 82h24"/>
+<path d="M68 22c4 4 6 10 6 18"/>
+<ellipse cx="66" cy="28" rx="2.5" ry="5" transform="rotate(-50 66 28)"/>
+<ellipse cx="76" cy="30" rx="2.5" ry="5" transform="rotate(40 76 30)"/>
+</svg>

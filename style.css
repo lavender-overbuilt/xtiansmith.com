@@ -11,7 +11,7 @@
   --rule: #bfe3e0;
   --veil: rgba(223, 243, 242, 0.5);
   --photo: url("https://images.unsplash.com/photo-1531816458010-fb7685eecbcb?ixlib=rb-4.1.0&q=80&fm=jpg&w=1920");
-  --meander: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Cpath d='M0 18H20M18 18V2H4V14H14V6H8V10' fill='none' stroke='%23ffffff' stroke-width='2' stroke-opacity='0.85'/%3E%3C/svg%3E");
+  --colonnade: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='110' fill='%23fff' fill-opacity='0.9'%3E%3Crect x='0' y='6' width='64' height='5'/%3E%3Crect x='0' y='14' width='64' height='9'/%3E%3Crect x='17' y='26' width='30' height='5'/%3E%3Cpath d='M19 31h26c-2 5-6 7-13 7s-11-2-13-7z'/%3E%3Cpath d='M22 38h20l1.5 56h-23z'/%3E%3Cpath d='M27 40v52M32 40v52M37 40v52' stroke='%232a8f8c' stroke-width='1.2' stroke-opacity='0.6'/%3E%3Crect x='0' y='94' width='64' height='5'/%3E%3Crect x='0' y='101' width='64' height='5'/%3E%3C/svg%3E");
 }
 
 /* Each page has its own classical photo, shown at half strength behind the page. */
@@ -36,11 +36,9 @@ body {
 }
 
 .band {
-  height: 90px;
+  height: 110px;
   margin: 3px;
-  background: var(--meander) left 0.6rem top 12px / 20px 20px repeat-x,
-              var(--meander) left 0.6rem bottom 12px / 20px 20px repeat-x,
-              var(--band);
+  background: var(--colonnade) left -8px top 0 / 64px 110px repeat-x, var(--band);
 }
 
 .epigraph { margin: -0.75rem 0 1rem; color: var(--muted); font: italic 1rem/1.4 Georgia, "Times New Roman", serif; }
@@ -116,6 +114,11 @@ a:hover { color: var(--title); }
 .tracks { padding-left: 1.5rem; }
 .singers { columns: 2; padding-left: 1.2rem; }
 
+/* Line drawings of antiquities, shown at half strength. */
+.antiquity { display: block; opacity: 0.5; height: auto; }
+.sidebar .antiquity { width: 90px; margin: 0 auto 1.5rem; }
+.main .antiquity { float: right; width: 110px; margin: 0 0 1rem 1.5rem; }
+
 .credits { margin-top: 0.25rem; }
 .credits a { color: var(--muted); }
 
@@ -128,8 +131,9 @@ a:hover { color: var(--title); }
 
 @media (max-width: 720px) {
   .page { margin: 0; border: 0; }
-  .band { height: 48px; margin: 0; background-position: left 0.6rem center, left 0.6rem center, 0 0; }
+  .band { height: 70px; margin: 0; background-size: 41px 70px, auto; }
   body { background-attachment: scroll; }
+  .main .antiquity { width: 70px; }
   .columns { grid-template-columns: 1fr; }
   .sidebar { order: 2; }
   .main { padding: 1.25rem; }
