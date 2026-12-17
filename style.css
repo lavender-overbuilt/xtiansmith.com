@@ -1,0 +1,116 @@
+/* Sister site to jeremysmith.com, with the same layout in warmer, classical colours. */
+:root {
+  --backdrop: #f2eee6;
+  --band: #7b2d26;
+  --title: #5a1f1a;
+  --link: #234e6b;
+  --text: #1b1b1b;
+  --muted: #555;
+  --page: #ffffff;
+  --sidebar: #f7f3ea;
+  --rule: #e1d8c6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--backdrop);
+  color: var(--text);
+  font: 16px/1.6 Arial, Helvetica, sans-serif;
+}
+
+.page {
+  max-width: 1040px;
+  margin: 1.5rem auto;
+  background: var(--page);
+  border: 1px solid var(--rule);
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+}
+
+.band { height: 90px; background: var(--band); margin: 3px; }
+
+a { color: var(--link); }
+a:hover { color: var(--title); }
+
+.site-header { text-align: center; padding: 1.5rem 1.5rem 0; }
+
+.site-title {
+  margin: 0 0 1.25rem;
+  font: italic bold 2.6rem/1.1 "Trebuchet MS", "Segoe UI", sans-serif;
+  letter-spacing: 0.02em;
+}
+.site-title a { color: var(--title); text-decoration: none; }
+
+.masthead { margin: 0 auto 1rem; max-width: 640px; }
+.masthead img { display: block; width: 100%; height: auto; }
+.masthead figcaption { color: var(--muted); font-size: 0.75rem; margin-top: 0.3rem; text-align: right; }
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1.5rem;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  font-size: 1.05rem;
+}
+.nav a[aria-current="page"] { color: var(--title); font-weight: bold; text-decoration: none; }
+
+.columns { display: grid; grid-template-columns: 230px 1fr; }
+
+.sidebar {
+  background: var(--sidebar);
+  padding: 1.5rem 1.25rem;
+  font-size: 0.9rem;
+  text-align: center;
+  color: #333;
+}
+.sidebar p { margin: 0 0 1.5rem; }
+.callout p { font-weight: bold; }
+
+.family { margin: 0 0 0.75rem; }
+.family img { display: block; margin: 0 auto; max-width: 100%; height: auto; border: 1px solid var(--rule); }
+.family figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 0.3rem; }
+
+.main { padding: 1.5rem 2rem 2rem; }
+.main h2 { font: bold 1.5rem/1.3 "Trebuchet MS", "Segoe UI", sans-serif; color: var(--title); margin: 0 0 0.75rem; }
+.main h3 { font-size: 1rem; margin: 1.5rem 0 0.5rem; }
+
+.dates { font-weight: bold; margin: 0 0 1.5rem; }
+.dates span { display: block; font-weight: normal; color: var(--muted); }
+
+.lead { font-size: 1.1rem; font-weight: bold; }
+
+.section { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+
+.memory {
+  border-left: 6px solid var(--band);
+  background: var(--sidebar);
+  margin: 1.25rem 0;
+  padding: 1rem 1.25rem;
+}
+.memory blockquote { margin: 0; font-style: italic; }
+.memory blockquote p { margin: 0 0 0.6rem; }
+.memory .by { margin: 0; font-size: 0.85rem; color: var(--muted); }
+
+.narrow { max-width: 760px; margin: 0 auto; }
+.tracks { padding-left: 1.5rem; }
+.singers { columns: 2; padding-left: 1.2rem; }
+
+.footer {
+  border-top: 1px solid var(--rule);
+  padding: 1rem 2rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 720px) {
+  .page { margin: 0; border: 0; }
+  .band { height: 48px; margin: 0; }
+  .columns { grid-template-columns: 1fr; }
+  .sidebar { order: 2; }
+  .main { padding: 1.25rem; }
+  .site-title { font-size: 2rem; }
+}
